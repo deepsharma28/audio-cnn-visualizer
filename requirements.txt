@@ -1,0 +1,12 @@
+pandas
+numpy
+torch
+torchaudio
+torchcodec
+tqdm
+tensorboard
+fastapi
+pydantic
+librosa
+soundfile
+modal
